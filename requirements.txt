@@ -1,0 +1,9 @@
+# Detected packages (verify names/versions as needed)
+python-dotenv
+langchain
+langchain-groq
+langchain-core
+ddgs
+beautifulsoup4
+wikipedia
+requests

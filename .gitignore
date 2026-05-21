@@ -1,3 +1,58 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+Env/
+venv/
+env/
+.venv/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Installer logs
+pip-log.txt
+
+# Test / coverage
+.pytest_cache/
+.tox/
+.coverage
+htmlcov/
+
+# IDEs and editors
+.vscode/
+.idea/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.*
+
+# Local project files
+history.json
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+*.swp
+
+# Python tooling
+.mypy_cache/
+.ropeproject/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
 # Environment and secrets (python-dotenv, API keys)
 .env
 .env.local
@@ -28,3 +83,6 @@ build/
 
 # Optional: uncomment if you don't want to commit chat history
 history.json
+
+
+.gitignore
