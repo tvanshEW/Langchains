@@ -86,3 +86,6 @@ history.json
 
 
 .gitignore
+
+Env
+/Env
